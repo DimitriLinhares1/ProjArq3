@@ -1,0 +1,7 @@
+bin/
+out/
+.idea/
+*.iml
+*.class
+target/
+sources.txt
